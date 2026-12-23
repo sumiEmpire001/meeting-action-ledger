@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(meeting_action_ledger_cpp LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(action_parser_test cpp/test.cpp)
+target_include_directories(action_parser_test PRIVATE cpp/include)
+enable_testing()
+add_test(NAME action_parser_test COMMAND action_parser_test)
